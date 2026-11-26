@@ -1,5 +1,13 @@
 {
- "assets": {},
+ "assets": {
+  "wood-kit-1": "db0d6ff8aedbe47d7f31a3f09f4739958ac0ca3d",
+  "wooden-furnitures": "474bba075452a21ab79c302108175c4a0c636542",
+  "wooden-stool": "d9efb61a7b58b1136d21ee28417a76695630fa35",
+  "ww1-aircraft-1": "4c0cf6f66e0839b832b9504d140ddac98564b4ae",
+  "ww1-class-n-zeppelin-zl26": "76c633770c1af1175ec6eab834e56c43dca69b63",
+  "xeon-alien-invaders": "25bbfe8f15c79e97bb857939eeda505dba9412be",
+  "zombies-style-game-basic-movements-free-blender-open-source-editable": "2388d103d9a94e5daff8911c2e7137075406f2bd"
+ },
  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
  "site": "https://opengameart.org",
  "source": "opengameart",
