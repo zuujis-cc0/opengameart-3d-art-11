@@ -1,0 +1,19 @@
+This document is for informational purposes only.
+If redistributing this archive, please include this file so that others may benefit from 
+the information included herein.
+
+All included files are, or have previously been, released into the public domain - CC0
+No credit is required.
+
+Included is the blend file, as well as obj exports of each piece.
+
+The textures were derived from:
+(They have been modified)
+https://opengameart.org/node/10172 - arikel - cc0
+https://opengameart.org/content/black-and-gold-1 - Your're perfect studio - cc0
+
+The floor textures are a modified form of:
+https://opengameart.org/content/medivel-stone-floor
+
+Preview image 3:
+Blender 2.79b
